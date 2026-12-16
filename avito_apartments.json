@@ -1,1 +1,402 @@
-[]
+[
+  {
+    "title": "Апартаменты-студия, 23,4 м², 1/6 эт.",
+    "price": 14700000,
+    "price_raw": "14 700 000 ₽",
+    "address": "ул. Грузинский Вал, 26с1 · \n4,8 · 5 отзывов\nБелорусская\nдо 5 мин.",
+    "link": "https://www.avito.ru/moskva/kvartiry/apartamenty-studiya_234_m_16_et._8386961220?context=H4sIAAAAAAAA_wE_AMD_YToyOntzOjEzOiJsb2NhbFByaW9yaXR5IjtiOjA7czoxOiJ4IjtzOjE2OiJaZG9tRVZXVkM3VlBjME9LIjt91EfMJz8AAAA",
+    "img": "https://50.img.avito.st/image/1/1.rWnfara-AYDJyqOBiVijSdPKA4Zt3QWAbbpgimFpACJqyQM.0270JPaZYZwUbvljtOSdr66OAZ_14mESgVZBzLUYKmU"
+  },
+  {
+    "title": "Квартира-студия, 28 м², 2/18 эт.",
+    "price": 70000,
+    "price_raw": "70 000 ₽ в месяц",
+    "address": "Багратионовский пр., 1Ак1\nФили\nдо 5 мин.",
+    "link": "https://www.avito.ru/moskva/kvartiry/kvartira-studiya_28_m_218_et._7747322809?context=H4sIAAAAAAAA_wE_AMD_YToyOntzOjEzOiJsb2NhbFByaW9yaXR5IjtiOjA7czoxOiJ4IjtzOjE2OiJaZG9tRVZXVkM3VlBjME9LIjt91EfMJz8AAAA",
+    "img": "https://b00.img.avito.st/image/1/1.0Gd9ALa-fI5roN6PUW-uICahfojPt3iOz9AdhMMDfSzIo34.XJH5lTPDW2PMEyeZO12ERKaTwX5lRWLwOUMTCF365_c?cqp=2.6_1L9vhKD2uBLt-qyrAoZheVsuS8u7cVFre6r7a9jrN4_pCIDjlm5anolzs-MLkTK_L9899P2epdVNs="
+  },
+  {
+    "title": "2-к. квартира, 58 м², 9/15 эт.",
+    "price": 19750000,
+    "price_raw": "19 750 000 ₽",
+    "address": "ул. Грина, 42 · \n5,0 · 3 отзыва\nБульвар Дмитрия Донского\n6–10 мин.",
+    "link": "https://www.avito.ru/moskva/kvartiry/2-k._kvartira_58_m_915_et._8566203993?context=H4sIAAAAAAAA_wE_AMD_YToyOntzOjEzOiJsb2NhbFByaW9yaXR5IjtiOjA7czoxOiJ4IjtzOjE2OiJaZG9tRVZXVkM3VlBjME9LIjt91EfMJz8AAAA",
+    "img": "https://c70.img.avito.st/image/1/1.K6OIpLa-h0qeBCVL0vQehPwEhUw6E4NKOnTmQDanhug9B4U.qffi4K4x0eKUvMFPe3AOCj2d55ZgRRZtBZAGeIWFTEE"
+  },
+  {
+    "title": "4-к. квартира, 80 м², 23/25 эт.",
+    "price": 36000000,
+    "price_raw": "36 000 000 ₽",
+    "address": "ул. Народного Ополчения, 3 · \n4,5 · 20 отзывов\nМнёвники\n11–15 мин.",
+    "link": "https://www.avito.ru/moskva/kvartiry/4-k._kvartira_80_m_2325_et._8386154793?context=H4sIAAAAAAAA_wE_AMD_YToyOntzOjEzOiJsb2NhbFByaW9yaXR5IjtiOjA7czoxOiJ4IjtzOjE2OiJaZG9tRVZXVkM3VlBjME9LIjt91EfMJz8AAAA",
+    "img": "https://30.img.avito.st/image/1/1.RKWx4ba-6EynQUpNtfgnnKtB6koDVuxMAzGJRg_i6e4EQuo.JHboRu9G8WmcTZQMs-wpnHRSmNo1SzG1e__3hIsh3Ts?cqp=2.6_1L9vhKD2uBLt-qyrAoZheVsuS8u7cVFre6r7a9jrN4_pCIDjlm5anolzs-MLkTK_L9899P2epdVNs="
+  },
+  {
+    "title": "Квартира-студия, 24 м², 9/33 эт.",
+    "price": 70000,
+    "price_raw": "70 000 ₽ в месяц",
+    "address": "ул. Добролюбова, 8к2\nБутырская\n6–10 мин.",
+    "link": "https://www.avito.ru/moskva/kvartiry/kvartira-studiya_24_m_933_et._8044286532?context=H4sIAAAAAAAA_wE_AMD_YToyOntzOjEzOiJsb2NhbFByaW9yaXR5IjtiOjA7czoxOiJ4IjtzOjE2OiJaZG9tRVZXVkM3VlBjME9LIjt91EfMJz8AAAA",
+    "img": "https://40.img.avito.st/image/1/1.kcuH-ba-PSKRWZ8jqa_UxKFZPyQ1TjkiNSlcKDn6PIAyWj8.CPYvWeIRYsY8tlKxRFEScP55vSk6w0iPTGTRUXMCHM0"
+  },
+  {
+    "title": "4-к. квартира, 124,2 м², 3/22 эт.",
+    "price": 87400000,
+    "price_raw": "87 400 000 ₽",
+    "address": "ул. Академика Павлова, 28 · \n4,8 · 20 отзывов\nМолодёжная\n6–10 мин.",
+    "link": "https://www.avito.ru/moskva/kvartiry/4-k._kvartira_1242_m_322_et._8569767230?context=H4sIAAAAAAAA_wE_AMD_YToyOntzOjEzOiJsb2NhbFByaW9yaXR5IjtiOjA7czoxOiJ4IjtzOjE2OiJaZG9tRVZXVkM3VlBjME9LIjt91EfMJz8AAAA",
+    "img": "https://b00.img.avito.st/image/1/1.VanZFba--UDPtVtB_3Rw4a21-0Zrov1Aa8WYSmcW-OJstvs.b0G1ztqb4TUIeegTX4glI5mo6MNvJi-M8rJtEDpV28s?cqp=2.6_1L9vhKD2uBLt-qyrAoZheVsuS8u7cVFre6r7a9jrN4_pCIDjlm5anolzs-MLkTK_L9899P2epdVNs="
+  },
+  {
+    "title": "2-к. квартира, 56 м², 14/14 эт.",
+    "price": 79000,
+    "price_raw": "79 000 ₽ в месяц",
+    "address": "ул. Вавилова, 31к1\nАкадемическая\n11–15 мин.",
+    "link": "https://www.avito.ru/moskva/kvartiry/2-k._kvartira_56_m_1414_et._8553451775?context=H4sIAAAAAAAA_wE_AMD_YToyOntzOjEzOiJsb2NhbFByaW9yaXR5IjtiOjA7czoxOiJ4IjtzOjE2OiJaZG9tRVZXVkM3VlBjME9LIjt91EfMJz8AAAA",
+    "img": ""
+  },
+  {
+    "title": "3-к. квартира, 70,6 м², 2/10 эт.",
+    "price": 150000,
+    "price_raw": "150 000 ₽ в месяц",
+    "address": "Красноказарменная ул., 14Ак6\nАвиамоторная\nдо 5 мин.",
+    "link": "https://www.avito.ru/moskva/kvartiry/3-k._kvartira_706_m_210_et._8508942754?context=H4sIAAAAAAAA_wE_AMD_YToyOntzOjEzOiJsb2NhbFByaW9yaXR5IjtiOjA7czoxOiJ4IjtzOjE2OiJaZG9tRVZXVkM3VlBjME9LIjt91EfMJz8AAAA",
+    "img": ""
+  },
+  {
+    "title": "3-к. квартира, 68 м², 15/16 эт.",
+    "price": 115000,
+    "price_raw": "115 000 ₽ в месяц",
+    "address": "Таможенный пр., 8к1\nСерп и Молот\n6–10 мин.",
+    "link": "https://www.avito.ru/moskva/kvartiry/3-k._kvartira_68_m_1516_et._8587423648?context=H4sIAAAAAAAA_wE_AMD_YToyOntzOjEzOiJsb2NhbFByaW9yaXR5IjtiOjA7czoxOiJ4IjtzOjE2OiJaZG9tRVZXVkM3VlBjME9LIjt91EfMJz8AAAA",
+    "img": ""
+  },
+  {
+    "title": "3-к. квартира, 77,5 м², 2/5 эт.",
+    "price": 27400000,
+    "price_raw": "27 400 000 ₽",
+    "address": "Подмосковная ул., 14\nТушинская\n16–20 мин.",
+    "link": "https://www.avito.ru/moskva/kvartiry/3-k._kvartira_775_m_25_et._8496723157?context=H4sIAAAAAAAA_wE_AMD_YToyOntzOjEzOiJsb2NhbFByaW9yaXR5IjtiOjA7czoxOiJ4IjtzOjE2OiJaZG9tRVZXVkM3VlBjME9LIjt91EfMJz8AAAA",
+    "img": ""
+  },
+  {
+    "title": "1-к. квартира, 36,9 м², 8/16 эт.",
+    "price": 14200000,
+    "price_raw": "14 200 000 ₽",
+    "address": "Долгопрудная аллея, 15к5 · \n4,2 · 5 отзывов\nДолгопрудная\n6–10 мин.",
+    "link": "https://www.avito.ru/moskva/kvartiry/1-k._kvartira_369_m_816_et._8525743545?context=H4sIAAAAAAAA_wE_AMD_YToyOntzOjEzOiJsb2NhbFByaW9yaXR5IjtiOjA7czoxOiJ4IjtzOjE2OiJaZG9tRVZXVkM3VlBjME9LIjt91EfMJz8AAAA",
+    "img": "https://30.img.avito.st/image/1/1.FaNY1ra5r0pudztKfqYH21F0u0zqUztK7n-ZSO51r0g.bahQZjuMyp0C1j1yYCY_HE1DbufB4o9NrbakPjUj9eg?cqp=2.EI1aZg-3nTjj2X2l0mbh9ealZRk="
+  },
+  {
+    "title": "4-к. квартира, 154 м², 14/18 эт.",
+    "price": 240000,
+    "price_raw": "240 000 ₽ в месяц",
+    "address": "Шмитовский пр., 20\nМосква-Сити\n6–10 мин.",
+    "link": "https://www.avito.ru/moskva/kvartiry/4-k._kvartira_154_m_1418_et._8364130921?context=H4sIAAAAAAAA_wE_AMD_YToyOntzOjEzOiJsb2NhbFByaW9yaXR5IjtiOjA7czoxOiJ4IjtzOjE2OiJaZG9tRVZXVkM3VlBjME9LIjt91EfMJz8AAAA",
+    "img": ""
+  },
+  {
+    "title": "2-к. квартира, 60 м², 3/5 эт.",
+    "price": 26000000,
+    "price_raw": "26 000 000 ₽",
+    "address": "Песочный пер., 2 · \n1 отзыв\nСокольники\nдо 5 мин.",
+    "link": "https://www.avito.ru/moskva/kvartiry/2-k._kvartira_60_m_35_et._8465596109?context=H4sIAAAAAAAA_wE_AMD_YToyOntzOjEzOiJsb2NhbFByaW9yaXR5IjtiOjA7czoxOiJ4IjtzOjE2OiJaZG9tRVZXVkM3VlBjME9LIjt91EfMJz8AAAA",
+    "img": "https://c60.img.avito.st/image/1/1.x6Aq1ra5fUkcd-lJKLmOrid3aU-YU-lJnH9LS5x1fUs.9iA1m5pP-ocdtRjs0cJWmE-d8TomL1nV1K2Be1eoalU"
+  },
+  {
+    "title": "2-к. квартира, 46 м², 3/13 эт.",
+    "price": 109600,
+    "price_raw": "109 600 ₽ в месяц",
+    "address": "ул. Василисы Кожиной, 13\nБагратионовская\n11–15 мин.",
+    "link": "https://www.avito.ru/moskva/kvartiry/2-k._kvartira_46_m_313_et._3627456107?context=H4sIAAAAAAAA_wE_AMD_YToyOntzOjEzOiJsb2NhbFByaW9yaXR5IjtiOjA7czoxOiJ4IjtzOjE2OiJaZG9tRVZXVkM3VlBjME9LIjt91EfMJz8AAAA",
+    "img": "https://b20.img.avito.st/image/1/1.xKPoY7a5fkrewupK7GizhvTDakxa5upKXspISF7Afkg.4_qwKPLizgpaas7e0HLtnBQtXX1f3Rd1p5-bREK8fAQ?cqp=2.EI1aZg-3nTjj2X2l0mbh9ealZRk="
+  },
+  {
+    "title": "2-к. апартаменты, 60 м², 2/39 эт.",
+    "price": 120000,
+    "price_raw": "120 000 ₽ в месяц",
+    "address": "Амурская ул., 1Ак4\nЛокомотив\n11–15 мин.",
+    "link": "https://www.avito.ru/moskva/kvartiry/2-k._apartamenty_60_m_239_et._8510615595?context=H4sIAAAAAAAA_wE_AMD_YToyOntzOjEzOiJsb2NhbFByaW9yaXR5IjtiOjA7czoxOiJ4IjtzOjE2OiJaZG9tRVZXVkM3VlBjME9LIjt91EfMJz8AAAA",
+    "img": ""
+  },
+  {
+    "title": "1-к. квартира, 59,6 м², 3/26 эт.",
+    "price": 110000,
+    "price_raw": "110 000 ₽ в месяц",
+    "address": "Рублёвское ш., 101\nМолодёжная\n6–10 мин.",
+    "link": "https://www.avito.ru/moskva/kvartiry/1-k._kvartira_596_m_326_et._8378684215?context=H4sIAAAAAAAA_wE_AMD_YToyOntzOjEzOiJsb2NhbFByaW9yaXR5IjtiOjA7czoxOiJ4IjtzOjE2OiJaZG9tRVZXVkM3VlBjME9LIjt91EfMJz8AAAA",
+    "img": "https://b20.img.avito.st/image/1/1.cIMu-ra5ymoYW15qQqsE_Whb3mycf15qmFP8aJhZymg.um4gQMZbZWmysc4NAmJSvH3rag5JxBTRZnyIWYksgzw?cqp=2.EI1aZg-3nTjj2X2l0mbh9ealZRk="
+  },
+  {
+    "title": "1-к. квартира, 37 м², 4/18 эт.",
+    "price": 85000,
+    "price_raw": "85 000 ₽ в месяц",
+    "address": "Михалковская ул., 48к2\nКоптево\n6–10 мин.",
+    "link": "https://www.avito.ru/moskva/kvartiry/1-k._kvartira_37_m_418_et._7255650152?context=H4sIAAAAAAAA_wE_AMD_YToyOntzOjEzOiJsb2NhbFByaW9yaXR5IjtiOjA7czoxOiJ4IjtzOjE2OiJaZG9tRVZXVkM3VlBjME9LIjt91EfMJz8AAAA",
+    "img": ""
+  },
+  {
+    "title": "1-к. апартаменты, 46,1 м², 5/22 эт.",
+    "price": 85000,
+    "price_raw": "85 000 ₽ в месяц",
+    "address": "Дегунинская ул., 7\nМоссельмаш\n6–10 мин.",
+    "link": "https://www.avito.ru/moskva/kvartiry/1-k._apartamenty_461_m_522_et._2777624512?context=H4sIAAAAAAAA_wE_AMD_YToyOntzOjEzOiJsb2NhbFByaW9yaXR5IjtiOjA7czoxOiJ4IjtzOjE2OiJaZG9tRVZXVkM3VlBjME9LIjt91EfMJz8AAAA",
+    "img": ""
+  },
+  {
+    "title": "Квартира-студия, 25,7 м², 2/30 эт.",
+    "price": 83000,
+    "price_raw": "83 000 ₽ в месяц",
+    "address": "Волгоградский пр-т, 32/5к3\nВолгоградский проспект\n6–10 мин.",
+    "link": "https://www.avito.ru/moskva/kvartiry/kvartira-studiya_257_m_230_et._8491675832?context=H4sIAAAAAAAA_wE_AMD_YToyOntzOjEzOiJsb2NhbFByaW9yaXR5IjtiOjA7czoxOiJ4IjtzOjE2OiJaZG9tRVZXVkM3VlBjME9LIjt91EfMJz8AAAA",
+    "img": ""
+  },
+  {
+    "title": "1-к. квартира, 42,4 м², 21/41 эт.",
+    "price": 140000,
+    "price_raw": "140 000 ₽ в месяц",
+    "address": "Шелепихинская наб., 34к5\nЗвенигородская\n6–10 мин.",
+    "link": "https://www.avito.ru/moskva/kvartiry/1-k._kvartira_424_m_2141_et._8466121992?context=H4sIAAAAAAAA_wE_AMD_YToyOntzOjEzOiJsb2NhbFByaW9yaXR5IjtiOjA7czoxOiJ4IjtzOjE2OiJaZG9tRVZXVkM3VlBjME9LIjt91EfMJz8AAAA",
+    "img": ""
+  },
+  {
+    "title": "2-к. квартира, 40 м², 25/32 эт.",
+    "price": 90000,
+    "price_raw": "90 000 ₽ в месяц",
+    "address": "Просторная ул., 7\nПреображенская площадь\n11–15 мин.",
+    "link": "https://www.avito.ru/moskva/kvartiry/2-k._kvartira_40_m_2532_et._2486072623?context=H4sIAAAAAAAA_wE_AMD_YToyOntzOjEzOiJsb2NhbFByaW9yaXR5IjtiOjA7czoxOiJ4IjtzOjE2OiJaZG9tRVZXVkM3VlBjME9LIjt91EfMJz8AAAA",
+    "img": ""
+  },
+  {
+    "title": "1-к. квартира, 39 м², 5/31 эт.",
+    "price": 90000,
+    "price_raw": "90 000 ₽ в месяц",
+    "address": "Волгоградский пр-т, 32/3к1\nУгрешская\nдо 5 мин.",
+    "link": "https://www.avito.ru/moskva/kvartiry/1-k._kvartira_39_m_531_et._8563351735?context=H4sIAAAAAAAA_wE_AMD_YToyOntzOjEzOiJsb2NhbFByaW9yaXR5IjtiOjA7czoxOiJ4IjtzOjE2OiJaZG9tRVZXVkM3VlBjME9LIjt91EfMJz8AAAA",
+    "img": ""
+  },
+  {
+    "title": "Квартира-студия, 19,6 м², 3/17 эт.",
+    "price": 11000000,
+    "price_raw": "11 000 000 ₽",
+    "address": "пос. Коммунарка, ул. Александры Монаховой, 84к3 · \n4,1 · 7 отзывов\nПотапово\n16–20 мин.",
+    "link": "https://www.avito.ru/moskva/kvartiry/kvartira-studiya_196_m_317_et._8256087032?context=H4sIAAAAAAAA_wE_AMD_YToyOntzOjEzOiJsb2NhbFByaW9yaXR5IjtiOjA7czoxOiJ4IjtzOjE2OiJaZG9tRVZXVkM3VlBjME9LIjt91EfMJz8AAAA",
+    "img": ""
+  },
+  {
+    "title": "3-к. квартира, 73 м², 32/54 эт.",
+    "price": 180000,
+    "price_raw": "180 000 ₽ в месяц",
+    "address": "2-я Хуторская ул., 34\nДмитровская\n6–10 мин.",
+    "link": "https://www.avito.ru/moskva/kvartiry/3-k._kvartira_73_m_3254_et._8673178639?context=H4sIAAAAAAAA_wE_AMD_YToyOntzOjEzOiJsb2NhbFByaW9yaXR5IjtiOjA7czoxOiJ4IjtzOjE2OiJaZG9tRVZXVkM3VlBjME9LIjt91EfMJz8AAAA",
+    "img": "https://b40.img.avito.st/image/1/1.oA1nwba5GuRRYI7kK_ubcWVhDuLVRI7k0Wgs5tFiGuY.YpqCsYNyB2wXu6R-n1EKq6hGs8RDBgM7L5yLaSI1ulo"
+  },
+  {
+    "title": "2-к. квартира, 59 м², 8/22 эт.",
+    "price": 93000,
+    "price_raw": "93 000 ₽ в месяц",
+    "address": "Вольная ул., 28/4к3\nСоколиная гора\n11–15 мин.",
+    "link": "https://www.avito.ru/moskva/kvartiry/2-k._kvartira_59_m_822_et._8569101325?context=H4sIAAAAAAAA_wE_AMD_YToyOntzOjEzOiJsb2NhbFByaW9yaXR5IjtiOjA7czoxOiJ4IjtzOjE2OiJaZG9tRVZXVkM3VlBjME9LIjt91EfMJz8AAAA",
+    "img": ""
+  },
+  {
+    "title": "1-к. квартира, 36 м², 18/24 эт.",
+    "price": 70000,
+    "price_raw": "70 000 ₽ в месяц",
+    "address": "Дмитровское ш., 71А\nВерхние Лихоборы\nдо 5 мин.",
+    "link": "https://www.avito.ru/moskva/kvartiry/1-k._kvartira_36_m_1824_et._8586781379?context=H4sIAAAAAAAA_wE_AMD_YToyOntzOjEzOiJsb2NhbFByaW9yaXR5IjtiOjA7czoxOiJ4IjtzOjE2OiJaZG9tRVZXVkM3VlBjME9LIjt91EfMJz8AAAA",
+    "img": ""
+  },
+  {
+    "title": "1-к. квартира, 35 м², 13/17 эт.",
+    "price": 90000,
+    "price_raw": "90 000 ₽ в месяц",
+    "address": "Очаковское ш., 5к1\nАминьевская\n6–10 мин.",
+    "link": "https://www.avito.ru/moskva/kvartiry/1-k._kvartira_35_m_1317_et._4104017510?context=H4sIAAAAAAAA_wE_AMD_YToyOntzOjEzOiJsb2NhbFByaW9yaXR5IjtiOjA7czoxOiJ4IjtzOjE2OiJaZG9tRVZXVkM3VlBjME9LIjt91EfMJz8AAAA",
+    "img": ""
+  },
+  {
+    "title": "3-к. апартаменты, 94,4 м², 7/20 эт.",
+    "price": 425000,
+    "price_raw": "425 000 ₽ в месяц",
+    "address": "Бумажный пр., 4\nСавёловская\n11–15 мин.",
+    "link": "https://www.avito.ru/moskva/kvartiry/3-k._apartamenty_944_m_720_et._2639434727?context=H4sIAAAAAAAA_wE_AMD_YToyOntzOjEzOiJsb2NhbFByaW9yaXR5IjtiOjA7czoxOiJ4IjtzOjE2OiJaZG9tRVZXVkM3VlBjME9LIjt91EfMJz8AAAA",
+    "img": ""
+  },
+  {
+    "title": "1-к. квартира, 40 м², 5/28 эт.",
+    "price": 110000,
+    "price_raw": "110 000 ₽ в месяц",
+    "address": "ул. Академика Королёва, 21\nОстанкино\nдо 5 мин.",
+    "link": "https://www.avito.ru/moskva/kvartiry/1-k._kvartira_40_m_528_et._8487313847?context=H4sIAAAAAAAA_wE_AMD_YToyOntzOjEzOiJsb2NhbFByaW9yaXR5IjtiOjA7czoxOiJ4IjtzOjE2OiJaZG9tRVZXVkM3VlBjME9LIjt91EfMJz8AAAA",
+    "img": ""
+  },
+  {
+    "title": "3-к. квартира, 91 м², 40/44 эт.",
+    "price": 250000,
+    "price_raw": "250 000 ₽ в месяц",
+    "address": "Ходынская ул., 2\nУлица 1905 года\n11–15 мин.",
+    "link": "https://www.avito.ru/moskva/kvartiry/3-k._kvartira_91_m_4044_et._2601945571?context=H4sIAAAAAAAA_wE_AMD_YToyOntzOjEzOiJsb2NhbFByaW9yaXR5IjtiOjA7czoxOiJ4IjtzOjE2OiJaZG9tRVZXVkM3VlBjME9LIjt91EfMJz8AAAA",
+    "img": "https://b10.img.avito.st/image/1/1.fuIXcba6xAsh0FALZwAJ28nS1A2HUtIJq_DQCaHG0A.k0yL59xGG8Ros-F1R-rJYBBuyS28SFZILWAHGDWvZGg?cqp=2.EI1aZg-3nTjj2X2l0mbh9ealZRk="
+  },
+  {
+    "title": "2-к. квартира, 61 м², 15/19 эт.",
+    "price": 14200000,
+    "price_raw": "14 200 000 ₽",
+    "address": "Пгт. Бутово, ЖК Бутово Парк, 6 · \n1 отзыв\nБутово\n16–20 мин.",
+    "link": "https://www.avito.ru/moskva/kvartiry/2-k._kvartira_61_m_1519_et._8341928671?context=H4sIAAAAAAAA_wE_AMD_YToyOntzOjEzOiJsb2NhbFByaW9yaXR5IjtiOjA7czoxOiJ4IjtzOjE2OiJaZG9tRVZXVkM3VlBjME9LIjt91EfMJz8AAAA",
+    "img": ""
+  },
+  {
+    "title": "3-к. квартира, 76 м², 13/18 эт.",
+    "price": 105000,
+    "price_raw": "105 000 ₽ в месяц",
+    "address": "ул. Академика Янгеля, 3к1\nУлица академика Янгеля\n6–10 мин.",
+    "link": "https://www.avito.ru/moskva/kvartiry/3-k._kvartira_76_m_1318_et._7621644017?context=H4sIAAAAAAAA_wE_AMD_YToyOntzOjEzOiJsb2NhbFByaW9yaXR5IjtiOjA7czoxOiJ4IjtzOjE2OiJaZG9tRVZXVkM3VlBjME9LIjt91EfMJz8AAAA",
+    "img": ""
+  },
+  {
+    "title": "2-к. квартира, 56 м², 20/20 эт.",
+    "price": 90000,
+    "price_raw": "90 000 ₽ в месяц",
+    "address": "Карамышевская наб., 56\nБульвар Генерала Карбышева\n16–20 мин.",
+    "link": "https://www.avito.ru/moskva/kvartiry/2-k._kvartira_56_m_2020_et._8617197310?context=H4sIAAAAAAAA_wE_AMD_YToyOntzOjEzOiJsb2NhbFByaW9yaXR5IjtiOjA7czoxOiJ4IjtzOjE2OiJaZG9tRVZXVkM3VlBjME9LIjt91EfMJz8AAAA",
+    "img": ""
+  },
+  {
+    "title": "1-к. квартира, 38 м², 17/17 эт.",
+    "price": 55000,
+    "price_raw": "55 000 ₽ в месяц",
+    "address": "ул. Лавриненко, 13к1\nНекрасовка\n16–20 мин.",
+    "link": "https://www.avito.ru/moskva/kvartiry/1-k._kvartira_38_m_1717_et._8481671451?context=H4sIAAAAAAAA_wE_AMD_YToyOntzOjEzOiJsb2NhbFByaW9yaXR5IjtiOjA7czoxOiJ4IjtzOjE2OiJaZG9tRVZXVkM3VlBjME9LIjt91EfMJz8AAAA",
+    "img": ""
+  },
+  {
+    "title": "2-к. квартира, 45 м², 4/4 эт.",
+    "price": 60000,
+    "price_raw": "60 000 ₽ в месяц",
+    "address": "Восточный административный округ, район Восточный, Главная ул., 20\nЩёлковская\nот 31 мин.",
+    "link": "https://www.avito.ru/moskva/kvartiry/2-k._kvartira_45_m_44_et._8416072766?context=H4sIAAAAAAAA_wE_AMD_YToyOntzOjEzOiJsb2NhbFByaW9yaXR5IjtiOjA7czoxOiJ4IjtzOjE2OiJaZG9tRVZXVkM3VlBjME9LIjt91EfMJz8AAAA",
+    "img": ""
+  },
+  {
+    "title": "3-к. квартира, 79,2 м², 11/12 эт.",
+    "price": 20500000,
+    "price_raw": "20 500 000 ₽",
+    "address": "ул. Перерва, 10 · \n3,2 · 5 отзывов\nПерерва\n11–15 мин.",
+    "link": "https://www.avito.ru/moskva/kvartiry/3-k._kvartira_792_m_1112_et._8610203309?context=H4sIAAAAAAAA_wE_AMD_YToyOntzOjEzOiJsb2NhbFByaW9yaXR5IjtiOjA7czoxOiJ4IjtzOjE2OiJaZG9tRVZXVkM3VlBjME9LIjt91EfMJz8AAAA",
+    "img": ""
+  },
+  {
+    "title": "1-к. апартаменты, 37 м², 20/21 эт.",
+    "price": 120000,
+    "price_raw": "120 000 ₽ в месяц",
+    "address": "ул. Зорге, 9Ак1\nХорошёво\n11–15 мин.",
+    "link": "https://www.avito.ru/moskva/kvartiry/1-k._apartamenty_37_m_2021_et._8641656510?context=H4sIAAAAAAAA_wE_AMD_YToyOntzOjEzOiJsb2NhbFByaW9yaXR5IjtiOjA7czoxOiJ4IjtzOjE2OiJaZG9tRVZXVkM3VlBjME9LIjt91EfMJz8AAAA",
+    "img": ""
+  },
+  {
+    "title": "3-к. квартира, 76 м², 9/12 эт.",
+    "price": 100000,
+    "price_raw": "100 000 ₽ в месяц",
+    "address": "Мячковский б-р, 6\nБратиславская\nдо 5 мин.",
+    "link": "https://www.avito.ru/moskva/kvartiry/3-k._kvartira_76_m_912_et._8538755910?context=H4sIAAAAAAAA_wE_AMD_YToyOntzOjEzOiJsb2NhbFByaW9yaXR5IjtiOjA7czoxOiJ4IjtzOjE2OiJaZG9tRVZXVkM3VlBjME9LIjt91EfMJz8AAAA",
+    "img": ""
+  },
+  {
+    "title": "1-к. квартира, 24 м², 2/2 эт.",
+    "price": 39999,
+    "price_raw": "39 999 ₽ в месяц",
+    "address": "Златоустовская ул., 39\nУхтомская\n6–10 мин.",
+    "link": "https://www.avito.ru/moskva/kvartiry/1-k._kvartira_24_m_22_et._4616812242?context=H4sIAAAAAAAA_wE_AMD_YToyOntzOjEzOiJsb2NhbFByaW9yaXR5IjtiOjA7czoxOiJ4IjtzOjE2OiJaZG9tRVZXVkM3VlBjME9LIjt91EfMJz8AAAA",
+    "img": ""
+  },
+  {
+    "title": "1-к. квартира, 42 м², 6/14 эт.",
+    "price": 38000,
+    "price_raw": "38 000 ₽ в месяц",
+    "address": "Липецкая ул., 13\nОрехово\nот 31 мин.",
+    "link": "https://www.avito.ru/moskva/kvartiry/1-k._kvartira_42_m_614_et._8547976929?context=H4sIAAAAAAAA_wE_AMD_YToyOntzOjEzOiJsb2NhbFByaW9yaXR5IjtiOjA7czoxOiJ4IjtzOjE2OiJaZG9tRVZXVkM3VlBjME9LIjt91EfMJz8AAAA",
+    "img": ""
+  },
+  {
+    "title": "2-к. квартира, 56 м², 30/32 эт.",
+    "price": 43000,
+    "price_raw": "43 000 ₽ в месяц",
+    "address": "Газгольдерная ул., 10\nНижегородская\n6–10 мин.",
+    "link": "https://www.avito.ru/moskva/kvartiry/2-k._kvartira_56_m_3032_et._8565639323?context=H4sIAAAAAAAA_wE_AMD_YToyOntzOjEzOiJsb2NhbFByaW9yaXR5IjtiOjA7czoxOiJ4IjtzOjE2OiJaZG9tRVZXVkM3VlBjME9LIjt91EfMJz8AAAA",
+    "img": ""
+  },
+  {
+    "title": "3-к. квартира, 59 м², 8/9 эт.",
+    "price": 76000,
+    "price_raw": "76 000 ₽ в месяц",
+    "address": "Новоясеневский пр-т, 21к1\nНовоясеневская\nдо 5 мин.",
+    "link": "https://www.avito.ru/moskva/kvartiry/3-k._kvartira_59_m_89_et._8519613757?context=H4sIAAAAAAAA_wE_AMD_YToyOntzOjEzOiJsb2NhbFByaW9yaXR5IjtiOjA7czoxOiJ4IjtzOjE2OiJaZG9tRVZXVkM3VlBjME9LIjt91EfMJz8AAAA",
+    "img": ""
+  },
+  {
+    "title": "3-к. квартира, 115 м², 19/25 эт.",
+    "price": 165000,
+    "price_raw": "165 000 ₽ в месяц",
+    "address": "Профсоюзная ул., 41\nНовые Черёмушки\nдо 5 мин.",
+    "link": "https://www.avito.ru/moskva/kvartiry/3-k._kvartira_115_m_1925_et._8498174405?context=H4sIAAAAAAAA_wE_AMD_YToyOntzOjEzOiJsb2NhbFByaW9yaXR5IjtiOjA7czoxOiJ4IjtzOjE2OiJaZG9tRVZXVkM3VlBjME9LIjt91EfMJz8AAAA",
+    "img": ""
+  },
+  {
+    "title": "1-к. квартира, 40 м², 5/10 эт.",
+    "price": 65000,
+    "price_raw": "65 000 ₽ в месяц",
+    "address": "ул. Авиаконструктора Миля, 1\nЖулебино\n6–10 мин.",
+    "link": "https://www.avito.ru/moskva/kvartiry/1-k._kvartira_40_m_510_et._7856714077?context=H4sIAAAAAAAA_wE_AMD_YToyOntzOjEzOiJsb2NhbFByaW9yaXR5IjtiOjA7czoxOiJ4IjtzOjE2OiJaZG9tRVZXVkM3VlBjME9LIjt91EfMJz8AAAA",
+    "img": ""
+  },
+  {
+    "title": "2-к. квартира, 38,5 м², 13/14 эт.",
+    "price": 18700000,
+    "price_raw": "18 700 000 ₽",
+    "address": "Болотниковская ул., 49 · \n1 отзыв\nЗюзино\n11–15 мин.",
+    "link": "https://www.avito.ru/moskva/kvartiry/2-k._kvartira_385_m_1314_et._8466207843?context=H4sIAAAAAAAA_wE_AMD_YToyOntzOjEzOiJsb2NhbFByaW9yaXR5IjtiOjA7czoxOiJ4IjtzOjE2OiJaZG9tRVZXVkM3VlBjME9LIjt91EfMJz8AAAA",
+    "img": ""
+  },
+  {
+    "title": "Квартира-студия, 36 м², 1/30 эт.",
+    "price": 95000,
+    "price_raw": "95 000 ₽ в месяц",
+    "address": "Новоостаповская ул., 16к1\nДубровка\n6–10 мин.",
+    "link": "https://www.avito.ru/moskva/kvartiry/kvartira-studiya_36_m_130_et._8510249162?context=H4sIAAAAAAAA_wE_AMD_YToyOntzOjEzOiJsb2NhbFByaW9yaXR5IjtiOjA7czoxOiJ4IjtzOjE2OiJaZG9tRVZXVkM3VlBjME9LIjt91EfMJz8AAAA",
+    "img": ""
+  },
+  {
+    "title": "Квартира-студия, 21 м², 14/17 эт.",
+    "price": 55000,
+    "price_raw": "55 000 ₽ в месяц",
+    "address": "ул. Трёхполье, 4\nСаларьево\n11–15 мин.",
+    "link": "https://www.avito.ru/moskva/kvartiry/kvartira-studiya_21_m_1417_et._8579300705?context=H4sIAAAAAAAA_wE_AMD_YToyOntzOjEzOiJsb2NhbFByaW9yaXR5IjtiOjA7czoxOiJ4IjtzOjE2OiJaZG9tRVZXVkM3VlBjME9LIjt91EfMJz8AAAA",
+    "img": ""
+  },
+  {
+    "title": "Квартира-студия, 22 м², 8/33 эт.",
+    "price": 47000,
+    "price_raw": "47 000 ₽ в месяц",
+    "address": "Иловайская ул., 4\nПерерва\n11–15 мин.",
+    "link": "https://www.avito.ru/moskva/kvartiry/kvartira-studiya_22_m_833_et._8579779414?context=H4sIAAAAAAAA_wE_AMD_YToyOntzOjEzOiJsb2NhbFByaW9yaXR5IjtiOjA7czoxOiJ4IjtzOjE2OiJaZG9tRVZXVkM3VlBjME9LIjt91EfMJz8AAAA",
+    "img": ""
+  },
+  {
+    "title": "1-к. квартира, 37 м², 9/14 эт.",
+    "price": 39000,
+    "price_raw": "39 000 ₽ в месяц",
+    "address": "Болотниковская ул., 31к1\nКаховская\n6–10 мин.",
+    "link": "https://www.avito.ru/moskva/kvartiry/1-k._kvartira_37_m_914_et._8526766510?context=H4sIAAAAAAAA_wE_AMD_YToyOntzOjEzOiJsb2NhbFByaW9yaXR5IjtiOjA7czoxOiJ4IjtzOjE2OiJaZG9tRVZXVkM3VlBjME9LIjt91EfMJz8AAAA",
+    "img": ""
+  },
+  {
+    "title": "Квартира-студия, 21 м², 31/36 эт.",
+    "price": 75000,
+    "price_raw": "75 000 ₽ в месяц",
+    "address": "Шелепихинская наб., 42к3\nЗвенигородская\n11–15 мин.",
+    "link": "https://www.avito.ru/moskva/kvartiry/kvartira-studiya_21_m_3136_et._8619281586?context=H4sIAAAAAAAA_wE_AMD_YToyOntzOjEzOiJsb2NhbFByaW9yaXR5IjtiOjA7czoxOiJ4IjtzOjE2OiJaZG9tRVZXVkM3VlBjME9LIjt91EfMJz8AAAA",
+    "img": ""
+  }
+]
